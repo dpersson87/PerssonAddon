@@ -1,0 +1,57 @@
+## Interface: 120005, 120007, 120100
+## Title: Persson Addon
+## Notes: Customizable combat reminders.
+## Author: Dpers
+## Version: 2.0.0
+## SavedVariables: PerssonAddonAceDB
+
+Libs\Ace3\LibStub\LibStub.lua
+Libs\Ace3\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\Ace3\AceAddon-3.0\AceAddon-3.0.xml
+Libs\Ace3\AceEvent-3.0\AceEvent-3.0.xml
+Libs\Ace3\AceDB-3.0\AceDB-3.0.xml
+Libs\Ace3\AceDBOptions-3.0\AceDBOptions-3.0.xml
+Libs\Ace3\AceConsole-3.0\AceConsole-3.0.xml
+Libs\Ace3\AceGUI-3.0\AceGUI-3.0.xml
+Libs\Ace3\AceConfig-3.0\AceConfig-3.0.xml
+
+PerssonAddon.lua
+Core\Fonts.lua
+Core\AuraPandemicDisplay.lua
+
+Modules\Rogue\BladeFlurryReminder.lua
+Modules\Rogue\AdrenalineRushReminder.lua
+Modules\Rogue\GarroteReminder.lua
+Modules\Rogue\RuptureReminder.lua
+
+Modules\Monk\CelestialConduitReminder.lua
+Modules\Mage\ArcaneSalvoReminder.lua
+Modules\Mage\FireBlastReminder.lua
+Modules\Mage\FrostShatterReminder.lua
+Modules\Paladin\ConsecrationReminder.lua
+Modules\Druid\FrenziedRegenerationReminder.lua
+Modules\Druid\RakeReminder.lua
+Modules\Druid\RipReminder.lua
+Modules\Druid\ThrashReminder.lua
+Modules\Druid\MoonfireReminder.lua
+Modules\Druid\SunfireReminder.lua
+Modules\Druid\LunarEclipseReminder.lua
+Modules\Druid\LifebloomReminder.lua
+Modules\Warrior\MortalStrikeReminder.lua
+Modules\DeathKnight\FesteringScytheReminder.lua
+Modules\DeathKnight\ScourgeStrikeDisplay.lua
+Modules\DeathKnight\DarkTransformationReminder.lua
+Modules\DeathKnight\SoulReaperReminder.lua
+Modules\DemonHunter\VengeanceSpenderDisplay.lua
+Modules\DemonHunter\BlurReminder.lua
+Modules\DemonHunter\ReaversGlaiveReminder.lua
+
+Modules\Hunter\SurvivalOfTheFittestReminder.lua
+Modules\Hunter\HuntersMarkReminder.lua
+
+Core\ProcOverlayControl.lua
+Core\TankTargetMacros.lua
+Core\MissingEnhancements.lua
+Core\FocusCastBar.lua
+Core\SpellReflectBar.lua
+Core\Config.lua
